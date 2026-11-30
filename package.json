@@ -46,15 +46,15 @@
     "@storybook/html": "^11.0.0-rc.0",
     "@storybook/html-vite": "^11.0.0-rc.0",
     "@testing-library/dom": "^10.4.2",
-    "@vitest/browser": "^5.1.1",
-    "@vitest/browser-playwright": "^5.1.1",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "gh-pages": "^6.3.0",
     "jsdom": "^31.0.1",
     "live-server": "1.2.2",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "playwright": "1.65.1",
     "publint": "^0.3.25",
     "react": "^19.3.1",
@@ -63,8 +63,8 @@
     "storybook": "^11.0.0-rc.0",
     "typescript": "^7.0.2",
     "virtual-dom-nodes": "^0.2.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@11.28.13"
+  "packageManager": "pnpm@11.29.0"
 }
