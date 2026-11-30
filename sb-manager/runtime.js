@@ -1,11 +1,10 @@
 import { a as __toESM, n as __esmMin } from "./_manager-chunks/runtime-XrdeG17s.js";
-import { Ar as init_channels, At as useTheme, B as Button, D as Route, Dt as keyframes, En as DocumentIcon, Et as init_emotion, Fn as GithubIcon, Ft as addons, H as Collapsible, It as eventToShortcut, J as Loader, K as Form, Kr as useMemo, Ln as HeartIcon, Mn as EyeIcon, Mr as Fragment, Mt as Consumer, Nn as FailedIcon, Nr as _storybook_global_react_default, O as init_router, Or as init_core_events, Ot as styled, Q as ScrollArea, Qn as StatusWarnIcon, R as ActionList, Rr as init__storybook_global_react, Ur as useEffect, Vn as LockIcon, Vr as useCallback, Vt as init_manager_api, Xn as StatusFailIcon, Xt as shortcutToHumanString, Yr as useState, Yt as shortcutMatchesShortcut, Zn as StatusPassIcon, Zt as types, a as Addon_TypesEnum, an as AlertIcon$1, ar as UndoIcon, bn as CloseIcon, c as REVIEW_STATUS_TYPE_ID, dr as AI_PROMPT_NUDGE, fn as CheckIcon, fr as CHANNEL_CREATED, ft as Tooltip, gt as init_components, in as useStorybookState, jn as EyeCloseIcon, jr as Component, kr as createBrowserChannel, l as init_types, mn as ChevronSmallDownIcon, mt as TooltipProvider, o as CHANGE_DETECTION_STATUS_TYPE_ID, ot as StorybookLogo, pr as CHANNEL_WS_DISCONNECT, q as Link, rn as useStorybookApi, s as NON_AGGREGATED_STATUS_TYPE_IDS, tr as SyncIcon, ur as init_icons, ut as TabsView, w as Location, xt as color } from "./_manager-chunks/runtime-DCKTSYpi.js";
-import { F as init_dist, I as scope } from "./_manager-chunks/runtime-C3gE6NU8.js";
-import { B as init_constants, L as ToolbarManager, M as useCopyButton, R as init_ToolbarManager, f as getAiSetupPrompt, j as init_useCopyButton, p as init_ai_prompts, z as TOOLBAR_ID } from "./_manager-chunks/runtime-BN9z7su9.js";
-import { o as curriedTransparentize$1, r as require_memoizerific, s as init_polished_esm } from "./_manager-chunks/runtime-CC1UsBet.js";
-import { _ as init_menu, n as init_Focus, t as Focus, v as menuTool } from "./_manager-chunks/runtime-Bre17gar.js";
-import { n as renderStorybookUI, o as init_useLocation, s as useLocationHash, t as init_manager } from "./_manager-chunks/runtime-B2z7f-2S.js";
-import { a as init_IconSymbols, c as UpgradeBlock, i as UseSymbol, l as init_UpgradeBlock, o as init_useChecklist, r as init_Sidebar, s as useChecklist } from "./_manager-chunks/runtime-uzHq56FA.js";
+import { Ar as init_channels, At as useTheme, B as Button, D as Route, Dt as keyframes, En as DocumentIcon, Et as init_emotion, Fn as GithubIcon, Ft as addons, H as Collapsible, It as eventToShortcut, J as Loader, K as Form, Kr as useMemo, Ln as HeartIcon, Mn as EyeIcon, Mr as Fragment, Mt as Consumer, Nn as FailedIcon, Nr as _storybook_global_react_default, O as init_router, Or as init_core_events, Ot as styled, Q as ScrollArea, Qn as StatusWarnIcon, R as ActionList, Rr as init__storybook_global_react, Ur as useEffect, Vn as LockIcon, Vr as useCallback, Vt as init_manager_api, Xn as StatusFailIcon, Xt as shortcutToHumanString, Yr as useState, Yt as shortcutMatchesShortcut, Zn as StatusPassIcon, Zt as types, a as Addon_TypesEnum, an as AlertIcon$1, ar as UndoIcon, bn as CloseIcon, c as REVIEW_STATUS_TYPE_ID, dr as AI_PROMPT_NUDGE, fn as CheckIcon, fr as CHANNEL_CREATED, ft as Tooltip, gt as init_components, in as useStorybookState, jn as EyeCloseIcon, jr as Component, kr as createBrowserChannel, l as init_types, mn as ChevronSmallDownIcon, mt as TooltipProvider, o as CHANGE_DETECTION_STATUS_TYPE_ID, ot as StorybookLogo, pr as CHANNEL_WS_DISCONNECT, q as Link, rn as useStorybookApi, s as NON_AGGREGATED_STATUS_TYPE_IDS, tr as SyncIcon, ur as init_icons, ut as TabsView, w as Location, xt as color } from "./_manager-chunks/runtime-BdYGaLdD.js";
+import { B as init_constants, L as ToolbarManager, M as useCopyButton, R as init_ToolbarManager, f as getAiSetupPrompt, j as init_useCopyButton, p as init_ai_prompts, z as TOOLBAR_ID } from "./_manager-chunks/runtime-BpM9PGhb.js";
+import { o as curriedTransparentize$1, r as require_memoizerific, s as init_polished_esm } from "./_manager-chunks/runtime-xMc0wLdH.js";
+import { _ as init_menu, n as init_Focus, t as Focus, v as menuTool } from "./_manager-chunks/runtime-DmEhulvN.js";
+import { n as renderStorybookUI, o as init_useLocation, s as useLocationHash, t as init_manager } from "./_manager-chunks/runtime-BrAFmFs3.js";
+import { a as init_IconSymbols, c as UpgradeBlock, i as UseSymbol, l as init_UpgradeBlock, o as init_useChecklist, r as init_Sidebar, s as useChecklist } from "./_manager-chunks/runtime-Ba9I41hV.js";
 //#region src/manager/manager-stores.ts
 var init_manager_stores = __esmMin((() => {
 	init_manager_api();
@@ -24,12 +23,11 @@ function isBranch(entry) {
 function isStoryRow(entry) {
 	return !!entry && "storyRowOf" in entry;
 }
-var import_memoizerific$1, document$2, globalWindow, get, getParent, getParents, getAncestorIds, searchItem, scrollIntoView, getStateType, removeNoiseFromName, isStoryHoistable, hoistSingleStoryComponents, storyRowId, addStoryRows, indexToTree;
+var import_memoizerific$1, document$1, globalWindow, get, getParent, getParents, getAncestorIds, searchItem, scrollIntoView, getStateType, removeNoiseFromName, isStoryHoistable, hoistSingleStoryComponents, storyRowId, addStoryRows, indexToTree;
 var init_tree = __esmMin((() => {
-	init_dist();
 	import_memoizerific$1 = /* @__PURE__ */ __toESM(require_memoizerific(), 1);
 	init_Sidebar();
-	({document: document$2, window: globalWindow} = scope);
+	({document: document$1, window: globalWindow} = globalThis);
 	get = (0, import_memoizerific$1.default)(1e3)((id, dataset) => dataset[id]);
 	getParent = (0, import_memoizerific$1.default)(1e3)((id, dataset) => {
 		const item = get(id, dataset);
@@ -51,7 +49,7 @@ var init_tree = __esmMin((() => {
 		if (!element) return;
 		const { top, bottom } = element.getBoundingClientRect();
 		if (!top || !bottom) return;
-		if (bottom > (document$2?.querySelector("#sidebar-bottom-wrapper")?.getBoundingClientRect().top || globalWindow.innerHeight || document$2.documentElement.clientHeight)) element.scrollIntoView({ block: center ? "center" : "nearest" });
+		if (bottom > (document$1?.querySelector("#sidebar-bottom-wrapper")?.getBoundingClientRect().top || globalWindow.innerHeight || document$1.documentElement.clientHeight)) element.scrollIntoView({ block: center ? "center" : "nearest" });
 	};
 	getStateType = (isLoading, isAuthRequired, isError, isEmpty) => {
 		switch (true) {
@@ -136,7 +134,7 @@ var init_tree = __esmMin((() => {
 	};
 	indexToTree = (index) => {
 		const tree = [];
-		const children = {};
+		const children = /* @__PURE__ */ new Map();
 		const processingQueue = [];
 		for (const item of Object.values(index)) {
 			const entry = {
@@ -145,14 +143,15 @@ var init_tree = __esmMin((() => {
 			};
 			if (item.type === "root" || !item.parent) tree.push(entry);
 			else {
-				children[item.parent] = children[item.parent] || [];
-				children[item.parent].push(entry);
+				const siblings = children.get(item.parent);
+				if (siblings) siblings.push(entry);
+				else children.set(item.parent, [entry]);
 			}
 		}
 		processingQueue.push(...tree);
 		while (processingQueue.length > 0) {
 			const current = processingQueue.shift();
-			const currentChildren = children[current.id] || [];
+			const currentChildren = children.get(current.id) ?? [];
 			current.resolvedChildren = currentChildren;
 			processingQueue.push(...currentChildren);
 		}
@@ -171,7 +170,7 @@ var init_tree = __esmMin((() => {
 * to the ancestors of a leaf and never to the leaf's own row, and does include root rows.
 */
 function getGroupStatus(index, allStatuses) {
-	const result = {};
+	const result = /* @__PURE__ */ new Map();
 	for (const item of Object.values(index)) {
 		if (item.type !== "story") continue;
 		const storyStatuses = allStatuses[item.id];
@@ -181,8 +180,8 @@ function getGroupStatus(index, allStatuses) {
 		while (currentItem) {
 			const pid = "parent" in currentItem ? currentItem.parent : void 0;
 			if (!pid) break;
-			const existing = result[pid];
-			if (!existing || statusPriority.indexOf(leafStatus) > statusPriority.indexOf(existing)) result[pid] = leafStatus;
+			const existing = result.get(pid);
+			if (!existing || statusPriority.indexOf(leafStatus) > statusPriority.indexOf(existing)) result.set(pid, leafStatus);
 			currentItem = index[pid];
 		}
 	}
@@ -200,13 +199,17 @@ function getGroupStatus(index, allStatuses) {
 * to the leaf's own row as well as to its ancestors, and never writes to a root row.
 */
 function getGroupDualStatus(index, allStatuses) {
-	const result = {};
+	const result = /* @__PURE__ */ new Map();
 	const promote = (id, status, slot) => {
 		if (index[id]?.type === "root") return;
-		const entry = result[id] ??= {
-			change: { value: "status-value:unknown" },
-			test: { value: "status-value:unknown" }
-		};
+		let entry = result.get(id);
+		if (!entry) {
+			entry = {
+				change: { value: "status-value:unknown" },
+				test: { value: "status-value:unknown" }
+			};
+			result.set(id, entry);
+		}
 		if (statusPriority.indexOf(status.value) > statusPriority.indexOf(entry[slot].value)) entry[slot] = status;
 	};
 	for (const item of Object.values(index)) {
@@ -859,7 +862,6 @@ var Container$2, Intro, GuidePage;
 var init_GuidePage = __esmMin((() => {
 	init__storybook_global_react();
 	init_components();
-	init_dist();
 	init_emotion();
 	init_useChecklist();
 	init_Checklist();
@@ -895,7 +897,7 @@ var init_GuidePage = __esmMin((() => {
 		}), /* @__PURE__ */ _storybook_global_react_default.createElement(Checklist, {
 			...checklist,
 			forceCollapsed: aiSetupItem?.isOpen
-		}), scope.FEATURES?.sidebarOnboardingChecklist !== false && /* @__PURE__ */ _storybook_global_react_default.createElement(_storybook_global_react_default.Fragment, null, checklist.openItems.length === 0 ? /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Your work here is done!") : checklist.widget.disable || checklist.openItems.every((item) => item.isMuted) ? /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Want to see this in the sidebar?", " ", /* @__PURE__ */ _storybook_global_react_default.createElement(Link, { onClick: () => checklist.disable(false) }, "Show in sidebar")) : /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Don't want to see this in the sidebar?", " ", /* @__PURE__ */ _storybook_global_react_default.createElement(Link, { onClick: () => checklist.mute(checklist.allItems.map(({ id }) => id)) }, "Remove from sidebar"))));
+		}), globalThis.FEATURES?.sidebarOnboardingChecklist !== false && /* @__PURE__ */ _storybook_global_react_default.createElement(_storybook_global_react_default.Fragment, null, checklist.openItems.length === 0 ? /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Your work here is done!") : checklist.widget.disable || checklist.openItems.every((item) => item.isMuted) ? /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Want to see this in the sidebar?", " ", /* @__PURE__ */ _storybook_global_react_default.createElement(Link, { onClick: () => checklist.disable(false) }, "Show in sidebar")) : /* @__PURE__ */ _storybook_global_react_default.createElement("center", null, "Don't want to see this in the sidebar?", " ", /* @__PURE__ */ _storybook_global_react_default.createElement(Link, { onClick: () => checklist.mute(checklist.allItems.map(({ id }) => id)) }, "Remove from sidebar"))));
 	};
 }));
 //#endregion
@@ -1168,7 +1170,6 @@ var Centered, LoaderWrapper, Message, Container, WhatsNewFooter, Iframe, AlertIc
 var init_whats_new = __esmMin((() => {
 	init__storybook_global_react();
 	init_components();
-	init_dist();
 	init_icons();
 	init_manager_api();
 	init_emotion();
@@ -1286,7 +1287,7 @@ var init_whats_new = __esmMin((() => {
 			copyContent: whatsNewData.blogUrl ?? whatsNewData.url,
 			onToggleNotifications: () => {
 				if (isNotificationsEnabled) {
-					if (scope.confirm("All update notifications will no longer be shown. Are you sure?")) api.toggleWhatsNewNotifications();
+					if (globalThis.confirm("All update notifications will no longer be shown. Are you sure?")) api.toggleWhatsNewNotifications();
 				} else api.toggleWhatsNewNotifications();
 			}
 		});
@@ -1304,13 +1305,12 @@ var init_whats_new_page = __esmMin((() => {
 }));
 //#endregion
 //#region src/manager/settings/index.tsx
-var document$1, Content, SidebarToggle, RouteWrapper, Pages, SettingsPages, settingsPageAddon;
+var Content, SidebarToggle, RouteWrapper, Pages, SettingsPages, settingsPageAddon;
 var init_settings = __esmMin((() => {
 	init__storybook_global_react();
 	init_components();
 	init_router();
 	init_types();
-	init_dist();
 	init_icons();
 	init_manager_api();
 	init_emotion();
@@ -1320,7 +1320,6 @@ var init_settings = __esmMin((() => {
 	init_GuidePage();
 	init_ShortcutsPage();
 	init_whats_new_page();
-	({document: document$1} = scope);
 	Content = styled(ScrollArea)(({ theme }) => ({ background: theme.background.content }));
 	SidebarToggle = styled.div({ "&&:has(*)": {
 		order: 0,
@@ -1345,8 +1344,8 @@ var init_settings = __esmMin((() => {
 					onClose();
 				}
 			};
-			document$1.addEventListener("keydown", handleEscape);
-			return () => document$1.removeEventListener("keydown", handleEscape);
+			document.addEventListener("keydown", handleEscape);
+			return () => document.removeEventListener("keydown", handleEscape);
 		}, [enableShortcuts, onClose]);
 		const api = useStorybookApi();
 		const toolsExtra = Object.values(api.getElements(Addon_TypesEnum.TOOLEXTRA));
@@ -1356,7 +1355,7 @@ var init_settings = __esmMin((() => {
 				title: "About",
 				children: /* @__PURE__ */ _storybook_global_react_default.createElement(RouteWrapper, { path: "about" }, /* @__PURE__ */ _storybook_global_react_default.createElement(AboutPage, { key: "about" }))
 			}];
-			if (scope.CONFIG_TYPE === "DEVELOPMENT" && scope.FEATURES?.menuOnboardingChecklist !== false) tabsToInclude.push({
+			if (globalThis.CONFIG_TYPE === "DEVELOPMENT" && globalThis.FEATURES?.menuOnboardingChecklist !== false) tabsToInclude.push({
 				id: "guide",
 				title: "Guide",
 				children: /* @__PURE__ */ _storybook_global_react_default.createElement(RouteWrapper, { path: "guide" }, /* @__PURE__ */ _storybook_global_react_default.createElement(GuidePage, { key: "guide" }))
@@ -1415,13 +1414,12 @@ var init_settings = __esmMin((() => {
 }));
 //#endregion
 //#region src/manager/runtime.tsx
-var WS_DISCONNECTED_NOTIFICATION_ID, channel, ReactProvider, document, rootEl;
+var WS_DISCONNECTED_NOTIFICATION_ID, channel, ReactProvider, rootEl;
 //#endregion
 __esmMin((() => {
 	init__storybook_global_react();
 	init_channels();
 	init_core_events();
-	init_dist();
 	init_icons();
 	init_manager_api();
 	init_emotion();
@@ -1467,7 +1465,6 @@ __esmMin((() => {
 			});
 		}
 	};
-	({document} = scope);
 	rootEl = document.getElementById("root");
 	setTimeout(() => {
 		renderStorybookUI(rootEl, new ReactProvider());

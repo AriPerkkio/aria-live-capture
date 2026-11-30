@@ -1,16 +1,16 @@
 import { a as __toESM, n as __esmMin, r as __exportAll } from "./_manager-chunks/globals-runtime-XrdeG17s.js";
-import { C as require_major, S as require_minor, T as require_diff, b as require_prerelease, ft as parse, ht as init_esm, mt as dedent, pt as stringify, ut as init_dist, w as require_gt, x as require_patch, y as require_store2 } from "./_manager-chunks/globals-runtime-CzGMgLxl.js";
-import { A as init_tags$1, B as init_status_store, D as BUILT_IN_FILTERS, E as isReviewManagerRoute, G as init_emotion, H as toStatusValue, J as init_create, K as create, L as UNIVERSAL_STATUS_STORE_OPTIONS, O as Tag, R as countStatusesByValue, S as buildArgsParam, T as init_routes, U as emotion_exports, V as statusValueShortName, _ as init_mock, a as registerService, at as UniversalStore, b as init_router, d as createChecklistStore, f as init_checklist_store, g as MockUniversalStore, h as init_test_provider_store, i as init_manager, it as init_storybook_error, k as USER_TAG_FILTER, l as useServiceCommand, m as createTestProviderStore, ot as init_universal_store, p as UNIVERSAL_TEST_PROVIDER_STORE_OPTIONS, q as create_exports, r as getService, rt as StorybookError, s as useServiceQuery, u as UNIVERSAL_CHECKLIST_STORE_OPTIONS, v as init_use_universal_store_manager, w as queryFromLocation, x as router_exports, y as useUniversalStore, z as createStatusStore } from "./_manager-chunks/globals-runtime-C9zyVjBa.js";
-import { $ as logger, A as SET_WHATS_NEW_CACHE, B as STORY_INDEX_INVALIDATED, C as SELECT_STORY, D as SET_GLOBALS, E as SET_FILTER, F as STORIES_COLLAPSE_ALL, G as TOGGLE_WHATS_NEW_NOTIFICATIONS, H as STORY_PREPARED, I as STORIES_EXPAND_ALL, J as UPDATE_STORY_ARGS, K as UPDATE_GLOBALS, L as STORY_ARGS_UPDATED, M as SHARED_STATE_SET, N as SIDEBAR_FILTER_CHANGED, O as SET_INDEX, P as SIDEBAR_OPEN_CONTEXT_MENU, Q as init_client_logger, R as STORY_CHANGED, S as RESULT_WHATS_NEW_DATA, T as SET_CURRENT_STORY, U as STORY_SPECIFIED, V as STORY_MISSING, W as TELEMETRY_ERROR, X as init_core_events, Y as core_events_exports, Z as client_logger_exports, _ as OPEN_IN_EDITOR_RESPONSE, a as channels_exports, b as REQUEST_WHATS_NEW_DATA, c as init_channel_slot, d as CURRENT_STORY_WAS_SET, f as DOCS_PREPARED, g as OPEN_IN_EDITOR_REQUEST, h as NAVIGATE_URL, i as mockChannel, j as SHARED_STATE_CHANGED, k as SET_STORIES, l as setChannel, m as GLOBALS_UPDATED, n as init_components, o as init_channels, p as FORCE_REMOUNT, q as UPDATE_QUERY_PARAMS, r as init_mock_channel, s as getChannel, t as components_exports, u as CONFIG_ERROR, v as PRELOAD_ENTRIES, w as SET_CONFIG, x as RESET_STORY_ARGS, y as PREVIEW_KEYDOWN, z as STORY_FINISHED } from "./_manager-chunks/globals-runtime-GMPwMeY7.js";
-import { At as init_dist$1, M as require_copy_to_clipboard, Z as FailedIcon, et as dist_exports, jt as scope, s as require_browser_dtector_umd_min, tt as init_dist$2 } from "./_manager-chunks/globals-runtime-C8r9nrt8.js";
-import { ct as require_react, it as require_jsx_runtime } from "./_manager-chunks/globals-runtime-DpF3al7J.js";
-import { B as FocusScope_exports, V as init_FocusScope } from "./_manager-chunks/globals-runtime-DUdJ_lLr.js";
-import { n as require_react_dom } from "./_manager-chunks/globals-runtime-DNgiu6EW.js";
-import { t as require_client } from "./_manager-chunks/globals-runtime-D23RyaMd.js";
-import { C as init_predicate, O as require_memoizerific, S as mergeWith, T as isEqual, a as init_array, b as omit, c as countBy, f as dequal, g as toMerged, i as throttle, m as init_object, n as init_function, p as init_dist$3, s as partition, v as pick } from "./_manager-chunks/globals-runtime-DfPn-YQU.js";
-import { r as stringify$1, t as init_main } from "./_manager-chunks/globals-runtime-Ci5x8rlg.js";
-import { n as types_exports, r as Addon_TypesEnum, t as init_types } from "./_manager-chunks/globals-runtime-bY5VYPyX.js";
-import { a as toId, i as titleToPath, r as sanitize, t as init_csf } from "./_manager-chunks/globals-runtime-D-fV66AU.js";
+import { C as require_major, S as require_minor, T as require_diff, b as require_prerelease, ft as parse, ht as init_esm, mt as dedent, pt as stringify, ut as init_dist, w as require_gt, x as require_patch, y as require_store2 } from "./_manager-chunks/globals-runtime-DoxwHGei.js";
+import { A as init_tags$1, B as init_status_store, D as BUILT_IN_FILTERS, E as isReviewManagerRoute, G as init_emotion, H as toStatusValue, J as init_create, K as create, L as UNIVERSAL_STATUS_STORE_OPTIONS, O as Tag, R as countStatusesByValue, S as buildArgsParam, T as init_routes, U as emotion_exports, V as statusValueShortName, _ as init_mock, a as registerService, at as UniversalStore, b as init_router, d as createChecklistStore, f as init_checklist_store, g as MockUniversalStore, h as init_test_provider_store, i as init_manager, it as init_storybook_error, k as USER_TAG_FILTER, l as useServiceCommand, m as createTestProviderStore, ot as init_universal_store, p as UNIVERSAL_TEST_PROVIDER_STORE_OPTIONS, q as create_exports, r as getService, rt as StorybookError, s as useServiceQuery, u as UNIVERSAL_CHECKLIST_STORE_OPTIONS, v as init_use_universal_store_manager, w as queryFromLocation, x as router_exports, y as useUniversalStore, z as createStatusStore } from "./_manager-chunks/globals-runtime-B1BzPuzJ.js";
+import { $ as logger, A as SET_WHATS_NEW_CACHE, B as STORY_INDEX_INVALIDATED, C as SELECT_STORY, D as SET_GLOBALS, E as SET_FILTER, F as STORIES_COLLAPSE_ALL, G as TOGGLE_WHATS_NEW_NOTIFICATIONS, H as STORY_PREPARED, I as STORIES_EXPAND_ALL, J as UPDATE_STORY_ARGS, K as UPDATE_GLOBALS, L as STORY_ARGS_UPDATED, M as SHARED_STATE_SET, N as SIDEBAR_FILTER_CHANGED, O as SET_INDEX, P as SIDEBAR_OPEN_CONTEXT_MENU, Q as init_client_logger, R as STORY_CHANGED, S as RESULT_WHATS_NEW_DATA, T as SET_CURRENT_STORY, U as STORY_SPECIFIED, V as STORY_MISSING, W as TELEMETRY_ERROR, X as init_core_events, Y as core_events_exports, Z as client_logger_exports, _ as OPEN_IN_EDITOR_RESPONSE, a as channels_exports, b as REQUEST_WHATS_NEW_DATA, c as init_channel_slot, d as CURRENT_STORY_WAS_SET, f as DOCS_PREPARED, g as OPEN_IN_EDITOR_REQUEST, h as NAVIGATE_URL, i as mockChannel, j as SHARED_STATE_CHANGED, k as SET_STORIES, l as setChannel, m as GLOBALS_UPDATED, n as init_components, o as init_channels, p as FORCE_REMOUNT, q as UPDATE_QUERY_PARAMS, r as init_mock_channel, s as getChannel, t as components_exports, u as CONFIG_ERROR, v as PRELOAD_ENTRIES, w as SET_CONFIG, x as RESET_STORY_ARGS, y as PREVIEW_KEYDOWN, z as STORY_FINISHED } from "./_manager-chunks/globals-runtime-Dl2tq9FO.js";
+import { ct as require_react, it as require_jsx_runtime } from "./_manager-chunks/globals-runtime--1lRd7R7.js";
+import { B as FocusScope_exports, V as init_FocusScope } from "./_manager-chunks/globals-runtime-YkLM2L2x.js";
+import { n as require_react_dom } from "./_manager-chunks/globals-runtime-3HLJiqst.js";
+import { t as require_client } from "./_manager-chunks/globals-runtime-BhTl_Zb7.js";
+import { M as require_copy_to_clipboard, Z as FailedIcon, et as dist_exports, s as require_browser_dtector_umd_min, tt as init_dist$1 } from "./_manager-chunks/globals-runtime-CWueO1ab.js";
+import { C as init_predicate, O as require_memoizerific, S as mergeWith, T as isEqual, a as init_array, b as omit, c as countBy, f as dequal, g as toMerged, i as throttle, m as init_object, n as init_function, p as init_dist$2, s as partition, v as pick } from "./_manager-chunks/globals-runtime-CaikDnYN.js";
+import { r as stringify$1, t as init_main } from "./_manager-chunks/globals-runtime-DLvvCpa3.js";
+import { n as types_exports, r as Addon_TypesEnum, t as init_types } from "./_manager-chunks/globals-runtime-DVI1QAOk.js";
+import { a as toId, i as titleToPath, r as sanitize, t as init_csf } from "./_manager-chunks/globals-runtime-DCc9_fZ8.js";
 //#region src/preview-errors.ts
 var InvalidChannelPageError, StatusTypeIdMismatchError$1;
 var init_preview_errors = __esmMin((() => {
@@ -643,12 +643,10 @@ async function handleRequest(request) {
 		return { indexError: err };
 	}
 }
-var location, fetch$1, getSourceType, addRefIds, applyRefStoryUpdates, parseUrl, getRedirectedRefUrl, init$11;
+var getSourceType, addRefIds, applyRefStoryUpdates, parseUrl, getRedirectedRefUrl, init$11;
 var init_refs = __esmMin((() => {
-	init_dist$1();
 	init_esm();
 	init_stories$1();
-	({location, fetch: fetch$1} = scope);
 	getSourceType = (source, refId) => {
 		const { origin: localOrigin, pathname: localPathname } = location;
 		const { origin: sourceOrigin, pathname: sourcePathname } = new URL(source);
@@ -740,14 +738,14 @@ var init_refs = __esmMin((() => {
 				const urlParseResult = parseUrl(url);
 				const headers = { Accept: "application/json" };
 				if (urlParseResult.authorization) Object.assign(headers, { Authorization: `Basic ${urlParseResult.authorization}` });
-				const [indexRequest, storiesRequest] = ["index.json", "stories.json"].map((file) => fetch$1(`${urlParseResult.url}/${file}${query}`, {
+				const [indexRequest, storiesRequest] = ["index.json", "stories.json"].map((file) => fetch(`${urlParseResult.url}/${file}${query}`, {
 					headers,
 					credentials
 				}));
 				const [indexResult, storiesResult] = await Promise.all([handleRequest(indexRequest), handleRequest(storiesRequest)]);
-				const refUrl = scope.CONFIG_TYPE === "DEVELOPMENT" && indexResult.storyIndex ? getRedirectedRefUrl(urlParseResult.url, (await indexRequest).url) : urlParseResult.url;
+				const refUrl = globalThis.CONFIG_TYPE === "DEVELOPMENT" && indexResult.storyIndex ? getRedirectedRefUrl(urlParseResult.url, (await indexRequest).url) : urlParseResult.url;
 				if (!indexResult.indexError || !storiesResult.indexError) {
-					const metadata = await handleRequest(fetch$1(`${urlParseResult.url}/metadata.json${query}`, {
+					const metadata = await handleRequest(fetch(`${urlParseResult.url}/metadata.json${query}`, {
 						headers,
 						credentials,
 						cache: "no-cache"
@@ -831,7 +829,7 @@ var init_refs = __esmMin((() => {
 				await store.setState({ refs: ordered });
 			}
 		};
-		const refs = !singleStory && scope.REFS || {};
+		const refs = !singleStory && globalThis.REFS || {};
 		const initialState = refs;
 		if (runCheck) new Promise(async (resolve) => {
 			for (const ref of Object.values(refs)) await api.checkRef({
@@ -882,7 +880,7 @@ var init$10;
 var init_globals = __esmMin((() => {
 	init_client_logger();
 	init_core_events();
-	init_dist$3();
+	init_dist$2();
 	init_events();
 	init$10 = ({ store, fullAPI, provider }) => {
 		const api = {
@@ -955,16 +953,14 @@ var layout_exports = /* @__PURE__ */ __exportAll({
 	init: () => init$9,
 	isDesktopViewport: () => isDesktopViewport,
 	isPagesViewMode: () => isPagesViewMode
-}), document$2, isFunction, ActiveTabs$1, isPagesViewMode, getDefaultLayoutState, focusableUIElements, getIsNavShown, getIsPanelShown, getIsFullscreen, getRecentVisibleSizes, applyLayoutOptions, applyUiOptions, isDesktopViewport, init$9;
+}), isFunction, ActiveTabs$1, isPagesViewMode, getDefaultLayoutState, focusableUIElements, getIsNavShown, getIsPanelShown, getIsFullscreen, getRecentVisibleSizes, applyLayoutOptions, applyUiOptions, isDesktopViewport, init$9;
 var init_layout = __esmMin((() => {
 	init_core_events();
-	init_dist$1();
 	init_object();
 	init_predicate();
 	init_create();
 	init_routes();
 	init_merge();
-	({document: document$2} = scope);
 	isFunction = (val) => typeof val === "function";
 	ActiveTabs$1 = {
 		SIDEBAR: "sidebar",
@@ -1049,7 +1045,7 @@ var init_layout = __esmMin((() => {
 		const uiKeys = Object.keys(uiState);
 		return toMerged(uiState, pick(options ?? {}, uiKeys));
 	};
-	isDesktopViewport = () => scope.matchMedia?.("(min-width: 600px)")?.matches ?? true;
+	isDesktopViewport = () => globalThis.matchMedia?.("(min-width: 600px)")?.matches ?? true;
 	init$9 = ({ store, provider, singleStory }) => {
 		const api = {
 			toggleFullscreen(nextState) {
@@ -1164,16 +1160,17 @@ var init_layout = __esmMin((() => {
 				const { forceFocus = false, select = false, poll = true, signal } = typeof options === "boolean" ? { select: options } : options ?? {};
 				if (!elementId) return false;
 				const attemptFocus = () => {
-					const element = document$2.getElementById(elementId);
+					const { document } = globalThis;
+					const element = document.getElementById(elementId);
 					if (!element) return false;
 					element.focus();
-					if (element !== document$2.activeElement && forceFocus && element.getAttribute("tabindex") === null) {
+					if (element !== document.activeElement && forceFocus && element.getAttribute("tabindex") === null) {
 						element.setAttribute("tabindex", "-1");
 						element.focus();
-						if (element === document$2.activeElement) element.addEventListener("blur", () => element.removeAttribute("tabindex"), { once: true });
+						if (element === document.activeElement) element.addEventListener("blur", () => element.removeAttribute("tabindex"), { once: true });
 						else element.removeAttribute("tabindex");
 					}
-					if (element !== document$2.activeElement && element.id !== document$2.activeElement?.id) return false;
+					if (element !== document.activeElement && element.id !== document.activeElement?.id) return false;
 					if (select) element.select?.();
 					return true;
 				};
@@ -1309,7 +1306,7 @@ var import_react$4, init$7;
 var init_open_in_editor = __esmMin((() => {
 	import_react$4 = /* @__PURE__ */ __toESM(require_react(), 1);
 	init_core_events();
-	init_dist$2();
+	init_dist$1();
 	init$7 = ({ provider, fullAPI }) => {
 		return {
 			api: { openInEditor(payload) {
@@ -1327,7 +1324,7 @@ var init_open_in_editor = __esmMin((() => {
 			} },
 			state: { notifications: [] },
 			init: async () => {
-				const { color } = await import("./_manager-chunks/globals-runtime-C9zyVjBa.js").then((n) => (n.G(), n.U));
+				const { color } = await import("./_manager-chunks/globals-runtime-B1BzPuzJ.js").then((n) => (n.G(), n.U));
 				provider.channel?.on(OPEN_IN_EDITOR_RESPONSE, (payload) => {
 					if (payload.error !== null) fullAPI.addNotification({
 						id: "open-in-editor-error",
@@ -1396,8 +1393,7 @@ var init_settings = __esmMin((() => {
 //#region src/manager-api/lib/platform.ts
 var navigator$1, isMacLike$1;
 var init_platform = __esmMin((() => {
-	init_dist$1();
-	({navigator: navigator$1} = scope);
+	({navigator: navigator$1} = globalThis);
 	isMacLike$1 = () => navigator$1 && navigator$1.platform ? !!navigator$1.platform.match(/(Mac|iPhone|iPod|iPad)/i) : false;
 }));
 //#endregion
@@ -1507,13 +1503,12 @@ function shouldSkipShortcut(event) {
 var import_copy_to_clipboard, navigator, document$1, isMacLike, controlOrMetaKey, defaultShortcuts, addonsShortcuts, init$4;
 var init_shortcuts = __esmMin((() => {
 	init_core_events();
-	init_dist$1();
 	import_copy_to_clipboard = /* @__PURE__ */ __toESM(require_copy_to_clipboard(), 1);
 	init_predicate();
 	init_client_logger();
 	init_shortcut();
 	init_layout();
-	({navigator, document: document$1} = scope);
+	({navigator, document: document$1} = globalThis);
 	isMacLike = () => navigator && navigator.platform ? !!navigator.platform.match(/(Mac|iPhone|iPod|iPad)/i) : false;
 	controlOrMetaKey = () => isMacLike() ? "meta" : "control";
 	defaultShortcuts = Object.freeze({
@@ -1752,7 +1747,7 @@ var init_shortcuts = __esmMin((() => {
 						fullAPI.emit(FORCE_REMOUNT, { storyId });
 						break;
 					case "openInEditor":
-						if (scope.CONFIG_TYPE === "DEVELOPMENT") fullAPI.openInEditor({ file: fullAPI.getCurrentStoryData().importPath });
+						if (globalThis.CONFIG_TYPE === "DEVELOPMENT") fullAPI.openInEditor({ file: fullAPI.getCurrentStoryData().importPath });
 						break;
 					case "openInIsolation":
 						if (storyId && viewMode === "story") {
@@ -1956,14 +1951,13 @@ function removeRemovedOptions(options) {
 	});
 	return result;
 }
-var normalizeSelectStoryPayload, fetch, STORY_INDEX_PATH, TAGS_FILTER, STATIC_FILTER, STATUS_FILTER, STATUS_CHANGE_REBUILD_THROTTLE, BUILT_IN_TAG_IDS, removedOptions, FILTER_KEYS, init$3;
+var normalizeSelectStoryPayload, STORY_INDEX_PATH, TAGS_FILTER, STATIC_FILTER, STATUS_FILTER, STATUS_CHANGE_REBUILD_THROTTLE, BUILT_IN_TAG_IDS, removedOptions, FILTER_KEYS, init$3;
 var init_stories = __esmMin((() => {
 	init_client_logger();
 	init_core_events();
 	init_csf();
 	init_router();
 	init_routes();
-	init_dist$1();
 	init_function();
 	init_tags$1();
 	init_status_store();
@@ -1983,7 +1977,6 @@ var init_stories = __esmMin((() => {
 			scrollTo
 		};
 	};
-	({fetch} = scope);
 	STORY_INDEX_PATH = "./index.json";
 	TAGS_FILTER = "tags-filter";
 	STATIC_FILTER = "static-filter";
@@ -2589,7 +2582,7 @@ var init_stories = __esmMin((() => {
 					options: { target: refId }
 				});
 			};
-			if (typeof scope.requestIdleCallback === "function") scope.requestIdleCallback(preloadSiblings);
+			if (typeof globalThis.requestIdleCallback === "function") globalThis.requestIdleCallback(preloadSiblings);
 			else setTimeout(preloadSiblings, 1);
 		});
 		provider.channel?.on(DOCS_PREPARED, function handler({ id, ...update }) {
@@ -2650,7 +2643,7 @@ var init_stories = __esmMin((() => {
 			});
 		});
 		fullStatusStore.onAllStatusChange(throttle(requestStatusFilterRebuild, STATUS_CHANGE_REBUILD_THROTTLE, { edges: ["leading", "trailing"] }));
-		const tagPresets = scope.TAGS_OPTIONS || {};
+		const tagPresets = globalThis.TAGS_OPTIONS || {};
 		const defaultTags = getDefaultTagsFromPreset(tagPresets);
 		const { tags, statuses } = queryFromLocation(location ?? { search: "" });
 		const parsedTags = parseTagsParam(tags);
@@ -2702,8 +2695,7 @@ var parseBoolean, parseSerializedParam, mergeSerializedParams, resolveIframeUrl,
 var init_url = __esmMin((() => {
 	init_core_events();
 	init_router();
-	init_dist$1();
-	init_dist$3();
+	init_dist$2();
 	init_object();
 	init_main();
 	init_merge();
@@ -2794,10 +2786,10 @@ var init_url = __esmMin((() => {
 				const { base, inheritArgs = isCurrentStory, inheritGlobals = true, queryParams = {}, refId, viewMode = "story", embed = false, freeze = false } = options;
 				if (refId && !refs[refId]) throw new Error(`Invalid refId: ${refId}`);
 				const pathname = location.pathname || "/";
-				const originAddress = scope.window.location.origin + pathname;
-				const networkAddress = scope.STORYBOOK_NETWORK_ADDRESS ?? originAddress;
+				const originAddress = globalThis.window.location.origin + pathname;
+				const networkAddress = globalThis.STORYBOOK_NETWORK_ADDRESS ?? originAddress;
 				const managerBase = base === "origin" ? originAddress : base === "network" ? networkAddress : pathname;
-				const previewBaseUrl = base ? managerBase : scope.document?.baseURI || originAddress;
+				const previewBaseUrl = base ? managerBase : globalThis.document?.baseURI || originAddress;
 				const previewBase = refId ? refs[refId].url + "/iframe.html" : resolveIframeUrl(previewBaseUrl, { absolute: Boolean(base) });
 				const refParam = refId ? `&refId=${encodeURIComponent(refId)}` : "";
 				const { args = "", globals = "", ...otherParams } = queryParams;
@@ -2889,9 +2881,9 @@ var init_url = __esmMin((() => {
 		provider.channel?.on(SET_CURRENT_STORY, () => updateArgsParam());
 		let handleOrId;
 		provider.channel?.on(STORY_ARGS_UPDATED, () => {
-			if ("requestIdleCallback" in scope.window) {
-				if (handleOrId) scope.window.cancelIdleCallback(handleOrId);
-				handleOrId = scope.window.requestIdleCallback(updateArgsParam, { timeout: 1e3 });
+			if ("requestIdleCallback" in globalThis.window) {
+				if (handleOrId) globalThis.window.cancelIdleCallback(handleOrId);
+				handleOrId = globalThis.window.requestIdleCallback(updateArgsParam, { timeout: 1e3 });
 			} else {
 				if (handleOrId) clearTimeout(handleOrId);
 				setTimeout(updateArgsParam, 100);
@@ -2927,14 +2919,13 @@ var init_url = __esmMin((() => {
 //#region src/manager-api/version.ts
 var version;
 var init_version = __esmMin((() => {
-	version = "11.0.0-rc.0";
+	version = "11.0.0-rc.1";
 }));
 //#endregion
 //#region src/manager-api/modules/versions.ts
 var versions_exports = /* @__PURE__ */ __exportAll({ init: () => init$1 });
-var import_memoizerific, import_diff, import_gt, import_major, import_minor, import_patch, import_prerelease, VERSIONCHECK, getVersionCheckData, normalizeRendererName, init$1;
+var import_memoizerific, import_diff, import_gt, import_major, import_minor, import_patch, import_prerelease, getVersionCheckData, normalizeRendererName, init$1;
 var init_versions = __esmMin((() => {
-	init_dist$1();
 	import_memoizerific = /* @__PURE__ */ __toESM(require_memoizerific(), 1);
 	import_diff = /* @__PURE__ */ __toESM(require_diff(), 1);
 	import_gt = /* @__PURE__ */ __toESM(require_gt(), 1);
@@ -2943,10 +2934,9 @@ var init_versions = __esmMin((() => {
 	import_patch = /* @__PURE__ */ __toESM(require_patch(), 1);
 	import_prerelease = /* @__PURE__ */ __toESM(require_prerelease(), 1);
 	init_version();
-	({VERSIONCHECK} = scope);
 	getVersionCheckData = (0, import_memoizerific.default)(1)(() => {
 		try {
-			return { ...JSON.parse(VERSIONCHECK).data || {} };
+			return { ...JSON.parse(globalThis.VERSIONCHECK).data || {} };
 		} catch (e) {
 			return {};
 		}
@@ -2987,8 +2977,8 @@ var init_versions = __esmMin((() => {
 				}
 				const [cleanedSubpath, hash] = subpath?.split("#") || [];
 				if (cleanedSubpath) url += asset ? cleanedSubpath : `${cleanedSubpath}/`;
-				if (renderer && typeof scope.STORYBOOK_RENDERER !== "undefined") {
-					const rendererName = scope.STORYBOOK_RENDERER;
+				if (renderer && typeof globalThis.STORYBOOK_RENDERER !== "undefined") {
+					const rendererName = globalThis.STORYBOOK_RENDERER;
 					if (rendererName) url += `?renderer=${normalizeRendererName(rendererName)}`;
 				}
 				if (ref) url += `${url.includes("?") ? "&" : "?"}ref=${ref}`;
@@ -3031,7 +3021,6 @@ var import_react$3, WHATS_NEW_NOTIFICATION_ID, StorybookIcon, init;
 var init_whatsnew = __esmMin((() => {
 	import_react$3 = /* @__PURE__ */ __toESM(require_react(), 1);
 	init_core_events();
-	init_dist$1();
 	WHATS_NEW_NOTIFICATION_ID = "whats-new";
 	StorybookIcon = ({ color = "currentColor", size = 14 }) => {
 		return /* @__PURE__ */ import_react$3.default.createElement("svg", {
@@ -3085,7 +3074,7 @@ var init_whatsnew = __esmMin((() => {
 			provider.channel?.emit(SET_WHATS_NEW_CACHE, cache);
 		}
 		const initModule = async () => {
-			if (scope.CONFIG_TYPE !== "DEVELOPMENT") return;
+			if (globalThis.CONFIG_TYPE !== "DEVELOPMENT") return;
 			const whatsNewData = await getLatestWhatsNewPost();
 			setWhatsNewState(whatsNewData);
 			const urlState = fullAPI.getUrlState();
@@ -3682,7 +3671,7 @@ var init_runtime = __esmMin((() => {
 	init_manager_errors();
 	init_router();
 	init_types();
-	init_dist$2();
+	init_dist$1();
 	init_manager_api();
 	init_emotion();
 	init_create();
@@ -3713,12 +3702,12 @@ var init_runtime = __esmMin((() => {
 //#endregion
 //#region src/manager/utils/prepareForTelemetry.ts
 function getBrowserInfo() {
-	if (!browserInfo) browserInfo = new import_browser_dtector_umd_min.default(scope.navigator?.userAgent).getBrowserInfo();
+	if (!browserInfo) browserInfo = new import_browser_dtector_umd_min.default(globalThis.navigator?.userAgent).getBrowserInfo();
 	return browserInfo;
 }
 function prepareForTelemetry(originalError) {
 	let error = originalError;
-	if (originalError.target === scope || originalError.currentTarget === scope || originalError.srcElement === scope) {
+	if (originalError.target === globalThis || originalError.currentTarget === globalThis || originalError.srcElement === globalThis) {
 		error = new Error(originalError.message);
 		error.name = originalError.name || error.name;
 	}
@@ -3729,7 +3718,6 @@ function prepareForTelemetry(originalError) {
 var import_browser_dtector_umd_min, browserInfo, errorMessages, shouldSkipError;
 var init_prepareForTelemetry = __esmMin((() => {
 	init_manager_errors();
-	init_dist$1();
 	import_browser_dtector_umd_min = /* @__PURE__ */ __toESM(require_browser_dtector_umd_min(), 1);
 	errorMessages = [
 		"ResizeObserver loop completed with undelivered notifications.",
