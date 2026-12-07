@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{i as t,r as n}from"./iframe-Bxp1ZGe4.js";var r,i,a,o,s,c;function l(){return(l=e((()=>{t(),r={title:`Unsupported/aria-relevant`},i=()=>n(`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{i as t,r as n}from"./iframe-Dz9BcC5d.js";var r,i,a,o,s,c;function l(){return(l=e((()=>{t(),r={title:`Unsupported/aria-relevant`},i=()=>n(`
         <ul aria-live="polite" aria-relevant="additions">
             <li>First</li>
         </ul>

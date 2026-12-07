@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-Bxp1ZGe4.js";var a,o,s,c,l,u,d,f,p;function m(){return(m=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Role/role="marquee"`},l=()=>i(`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-Dz9BcC5d.js";var a,o,s,c,l,u,d,f,p;function m(){return(m=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Role/role="marquee"`},l=()=>i(`
         <div role="marquee">
         </div>
         `,`

@@ -1,54 +1,54 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-Bxp1ZGe4.js";var a,o,s,c,l,u,d,f,p;function m(){return(m=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Aria-live/aria-live="off"`},l=()=>i(`
-        <div aria-live="off">
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-Dz9BcC5d.js";var a,o,s,c,l,u,d,f,p;function m(){return(m=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Role/role="timer"`},l=()=>i(`
+        <div role="timer">
         </div>
         `,`
-        <div aria-live="off">
+        <div role="timer">
             Hello world
         </div>
         `),l.storyName=`With text content ❌`,l.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).not.toBeAnnounced()},u=()=>i(`
-        <div aria-live="off">
-            <div aria-live="polite">
+        <div role="timer">
+            <div role="status">
             </div>
         </div>
         `,`
-        <div aria-live="off">
-            <div aria-live="polite">
+        <div role="timer">
+            <div role="status">
                 Hello world
             </div>
         </div>
         `),u.storyName=`Wraps live region ✅`,u.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).toBeAnnounced(`polite`)},d=()=>i(`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
             </div>
         </div>
         `,`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
                 Hello world
             </div>
         </div>
         `),d.storyName=`Wrapped in live region ❌`,d.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).not.toBeAnnounced()},f=()=>i(`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
             </div>
         </div>
         `,`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
                 Hello
             </div>
             <div>
                 world
             </div>
         </div>
-        `),f.storyName=`Sibling is visible ⚠️`,f.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`world`).not.toBeAnnounced(),await o.click(t),s(`world`).toBeAnnounced(`polite`),s(`Hello`).not.toBeAnnounced(),s(`Hello world`).not.toBeAnnounced()},p=[`WithTextContent`,`WrapsLiveRegion`,`WrappedInLiveRegion`,`SiblingIsVisible`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`() => {
+        `),f.storyName=`Sibling is visible ⚠️`,f.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`world`).not.toBeAnnounced(`polite`),await o.click(t),s(`world`).toBeAnnounced(`polite`),s(`Hello`).not.toBeAnnounced(),s(`Hello world`).not.toBeAnnounced()},p=[`WithTextContent`,`WrapsLiveRegion`,`WrappedInLiveRegion`,`SiblingIsVisible`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div aria-live="off">
+        <div role="timer">
         </div>
         \`,
     \`
-        <div aria-live="off">
+        <div role="timer">
             Hello world
         </div>
         \`,
@@ -56,14 +56,14 @@ import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r
 }`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div aria-live="off">
-            <div aria-live="polite">
+        <div role="timer">
+            <div role="status">
             </div>
         </div>
         \`,
     \`
-        <div aria-live="off">
-            <div aria-live="polite">
+        <div role="timer">
+            <div role="status">
                 Hello world
             </div>
         </div>
@@ -72,14 +72,14 @@ import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r
 }`,...u.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
             </div>
         </div>
         \`,
     \`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
                 Hello world
             </div>
         </div>
@@ -88,14 +88,14 @@ import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r
 }`,...d.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
             </div>
         </div>
         \`,
     \`
-        <div aria-live="polite">
-            <div aria-live="off">
+        <div role="status">
+            <div role="timer">
                 Hello
             </div>
             <div>
