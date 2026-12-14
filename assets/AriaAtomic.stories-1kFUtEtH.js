@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{i as t,r as n}from"./iframe-B4TJpJcz.js";var r,i,a,o;function s(){return(s=e((()=>{t(),r={title:`Unsupported/aria-atomic`},i=()=>n(`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{i as t,r as n}from"./iframe-DQhRFWGL.js";var r,i,a,o;function s(){return(s=e((()=>{t(),r={title:`Unsupported/aria-atomic`},i=()=>n(`
         <div aria-live="polite" aria-atomic="true">
             <span>Hello</span>
         </div>

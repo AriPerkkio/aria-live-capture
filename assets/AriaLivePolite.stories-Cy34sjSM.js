@@ -1,24 +1,24 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-B4TJpJcz.js";var a,o,s,c,l,u,d;function f(){return(f=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Role/role="log"`},l=()=>i(`
-        <div role="log">
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-DQhRFWGL.js";var a,o,s,c,l,u,d;function f(){return(f=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Aria-live/aria-live="polite"`},l=()=>i(`
+        <div aria-live="polite">
         </div>
         `,`
-        <div role="log">
+        <div aria-live="polite">
             Hello world
         </div>
         `),l.storyName=`Live region available before content ✅`,l.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).toBeAnnounced(`polite`)},u=()=>i(`
         <div></div>
         `,`
-        <div role="log">
+        <div aria-live="polite">
             Hello world
         </div>
         `),u.storyName=`Live region unavailable before content ❌`,u.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).not.toBeAnnounced()},d=[`LiveRegionAvailableBeforeContent`,`LiveRegionUnavailableBeforeContent`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div role="log">
+        <div aria-live="polite">
         </div>
         \`,
     \`
-        <div role="log">
+        <div aria-live="polite">
             Hello world
         </div>
         \`,
@@ -29,7 +29,7 @@ import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r
         <div></div>
         \`,
     \`
-        <div role="log">
+        <div aria-live="polite">
             Hello world
         </div>
         \`,
