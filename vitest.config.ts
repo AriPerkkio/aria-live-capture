@@ -11,6 +11,7 @@ export default defineConfig({
     coverage: {
       enabled: true,
       include: ["src"],
+      reporter: ["text", ["html", { singleFile: true }]],
       thresholds: {
         statements: 90,
         branches: 85,
