@@ -42,7 +42,55 @@ jobs:
       - name: Unit Tests
         run: pnpm test
 
+      - name: Upload HTML coverage report
+        if: github.event_name == 'pull_request' && matrix.node-version == 24
+        uses: actions/upload-artifact@v7
+        with:
+          name: html-coverage-report
+          path: coverage/index.html
+          retention-days: 1
+
       - name: Documentation Tests
         run: |
           pnpm docs:build
           pnpm test:docs
+
+  # Separate job so that only this one, which runs no pull request code, gets a writable token
+  coverage-report:
+    name: Publish coverage report on PR
+    needs: build
+    # Pull requests from forks get a read-only token
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: html-coverage-report
+
+      # https://docs.github.com/en/rest/pulls/artifacts
+      - name: Publish pull request artifact
+        # Pull request artifacts are in public preview
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        # with `pipefail`, so that a failing `jq` fails the step
+        shell: bash
+        run: |
+          # A run that finishes after the run of a newer push must not replace its report
+          current_sha="$(gh api "repos/$REPOSITORY/pulls/$PR_NUMBER" --jq .head.sha)"
+          if [ "$current_sha" != "$HEAD_SHA" ]; then
+            echo "Skipped: $HEAD_SHA is no longer the head of the pull request"
+            exit 0
+          fi
+
+          jq -n --rawfile body index.html --arg sha "$HEAD_SHA" \
+            '{ type: "embedded_html", body: $body, commit_oid: $sha }' |
+          gh api --method PUT "repos/$REPOSITORY/pulls/$PR_NUMBER/artifacts/coverage" \
+            --header "X-GitHub-Api-Version: 2026-03-10" \
+            --input -
