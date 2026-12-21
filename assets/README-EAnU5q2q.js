@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,M as n,N as r,a as i,o as a,s as o}from"./blocks-DO0dpBQE.js";var s;function c(){return(c=e((()=>{s=`# aria-live-capture
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,M as n,N as r,a as i,o as a,s as o}from"./blocks-BEfC3Otx.js";var s;function c(){return(c=e((()=>{s=`# aria-live-capture
 
 <a href="https://www.npmjs.com/package/aria-live-capture">
     <img alt="version" src="https://img.shields.io/npm/v/aria-live-capture" />

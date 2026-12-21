@@ -1,42 +1,36 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-DQhRFWGL.js";var a,o,s,c,l,u,d;function f(){return(f=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Elements/<output>`},l=()=>i(`
-        <output>
-        </output>
-        `,`
-        <output>
-            Hello world
-        </output>
-        `),l.storyName=`Live region available before content ✅`,l.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).toBeAnnounced(`polite`)},u=()=>i(`
-        <div>
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,P as n,i as r,r as i}from"./iframe-DBaFu5IB.js";var a,o,s,c,l,u,d;function f(){return(f=e((()=>{n(),r(),t(),{within:a,userEvent:o}=__STORYBOOK_MODULE_TEST__,{expect:s}=__STORYBOOK_MODULE_TEST__,c={title:`Aria-live/aria-live="polite"`},l=()=>i(`
+        <div aria-live="polite">
         </div>
         `,`
-        <div>
-            <output>
-                Hello world
-            </output>
+        <div aria-live="polite">
+            Hello world
+        </div>
+        `),l.storyName=`Live region available before content ✅`,l.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).toBeAnnounced(`polite`)},u=()=>i(`
+        <div></div>
+        `,`
+        <div aria-live="polite">
+            Hello world
         </div>
         `),u.storyName=`Live region unavailable before content ❌`,u.play=async({canvasElement:e})=>{let t=a(e).getByRole(`button`);s(`Hello world`).not.toBeAnnounced(),await o.click(t),s(`Hello world`).not.toBeAnnounced()},d=[`LiveRegionAvailableBeforeContent`,`LiveRegionUnavailableBeforeContent`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <output>
-        </output>
+        <div aria-live="polite">
+        </div>
         \`,
     \`
-        <output>
+        <div aria-live="polite">
             Hello world
-        </output>
+        </div>
         \`,
   );
 }`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`() => {
   return createMountToggle(
     \`
-        <div>
-        </div>
+        <div></div>
         \`,
     \`
-        <div>
-            <output>
-                Hello world
-            </output>
+        <div aria-live="polite">
+            Hello world
         </div>
         \`,
   );
