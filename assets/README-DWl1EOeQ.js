@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,M as n,N as r,a as i,o as a,s as o}from"./blocks-BEfC3Otx.js";var s;function c(){return(c=e((()=>{s=`# aria-live-capture
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{F as t,M as n,N as r,a as i,o as a,s as o}from"./blocks-bA4B9COC.js";var s;function c(){return(c=e((()=>{s=`# aria-live-capture
 
 <a href="https://www.npmjs.com/package/aria-live-capture">
     <img alt="version" src="https://img.shields.io/npm/v/aria-live-capture" />
@@ -196,5 +196,5 @@ PASS ✅  | "Loading" is announced
 |  \`aria-atomic\`  | ❌ 👷  |
 |   \`aria-busy\`   |   ❌   |
 | \`aria-relevant\` |   ❌   |
-`})))()}function l(e){return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsx)(a,{title:`Aria Live Capture`}),`
-`,(0,d.jsx)(i,{children:s})]})}function u(e={}){let{wrapper:t}={...r(),...e.components};return t?(0,d.jsx)(t,{...e,children:(0,d.jsx)(l,{...e})}):l(e)}var d;function f(){return(f=e((()=>{d=t(),n(),o(),c()})))()}f();export{u as default};
+`})))()}function l(e){return d.jsxs(d.Fragment,{children:[d.jsx(a,{title:`Aria Live Capture`}),`
+`,d.jsx(i,{children:s})]})}function u(e={}){let{wrapper:t}={...r(),...e.components};return t?d.jsx(t,{...e,children:d.jsx(l,{...e})}):l(e)}var d;function f(){return(f=e((()=>{d=t(),n(),o(),c()})))()}f();export{u as default};
